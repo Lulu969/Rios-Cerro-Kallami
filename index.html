@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistemas :: Ritos Kallami V2</title>
+    <!-- Vinculación del archivo CSS externo -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Tipografías del proyecto -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    </head>
+<body>
+
+    <!-- Menú de Navegación Sticky -->
+    <nav>
+        <div class="logo">SISTEMAS :: KALLAMI</div>
+        <ul class="nav-links">
+            <li><a href="#" class="tab-link active" onclick="openTab(event, 'video')">Video</a></li>
+            <li><a href="#" class="tab-link" onclick="openTab(event, 'relato')">Relato</a></li>
+            <li><a href="#" class="tab-link" onclick="openTab(event, 'sistemas')">Análisis Sistémico</a></li>
+            <li><a href="#" class="tab-link" onclick="openTab(event, 'heroe')">Héroe</a></li>
+            <li><a href="#" class="tab-link" onclick="openTab(event, 'ia')">Documentación IA</a></li>
+            <li><a href="#" class="tab-link" onclick="openTab(event, 'creditos')">Créditos</a></li>
+        </ul>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <!-- Cabecera Principal (Visible en todas las pestañas) -->
+    <header>
+        <div class="header-content container">
+            <h1>Ritos y Tipos de Agua en el Cerro Kallami</h1>
+            <p class="subtitle">Mención: Ingeniería de Sistemas — Taller de Proyectos</p>
+        </div>
+    </header>
+
+    <div class="container main-content">
+
+        <!-- ========================= PESTAÑA 1: VIDEO ========================= -->
+            <div id="video" class="tab-content active">
+                <h2>1. Video Narrativo del Proyecto</h2>
+
+                <div class="card video-card">
+                    <div class="video-section-wrapper">
+                        <div class="video-wrapper">
+
+                            <iframe
+                                src="https://www.youtube.com/embed/Y24z8J7vWfo"
+                                title="Video Narrativo del Proyecto"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                allowfullscreen>
+                            </iframe>
+
+                        </div>
+                    </div>
+
+                    <div class="card-details text-center">
+                        <p><strong>Estructura del Video (01:49):</strong></p>
+                        <p>• Parte A (Relato Original) | Parte B (Reinterpretación Actual) | Parte C (Créditos).</p>
+                    </div>
+                </div>
+            </div>
+
+        <!-- ========================= PESTAÑA 2: RELATO ========================= -->
+        <div id="relato" class="tab-content">
+            <h2>2. Relato Original y Contexto Ancestral</h2>
+            <div class="grid-relato">
+                <!-- Apartado para la imagen del relato -->
+                <div class="card image-card relato-image-container">
+                    <h3>Visualización del Relato</h3>
+                    <div class="image-placeholder">
+                        <img src="imagen_relato.jfif" alt="Representación del Relato Ancestral">
+                        <span class="placeholder-text">[ Espacio para Imagen del Relato ]</span>
+                    </div>
+                </div>
+                <!-- Texto del Relato -->
+                <div class="card relato-card">
+                    <h3>Contexto: Pucarani, Ikiaka, julio de 2006</h3>
+                    <p class="narrador"><em>Narra Ernesto Marqués Chávez</em></p>
+                    <div class="relato-text">
+                        <p>Una Ñangha se le ha aparecido a una persona, la ha asustado. Con el susto lo ha vencido y lo ha enfermado. A fin de que se sane le han hecho un cambio ritual cósmico con un perro...</p>
+                        <p>También van a hacer ritual en tiempo seco, cuando no llueve, cuando está sembrada la papa, van al cerro Kallami. En el cerro Kallami hacen ritual y con ese ritual, la lluvia de por sí nomás llega.</p>
+                        <p>Hay tres tipos de agua ahí arriba: un agua es granizada; otra es lluvia y otra agua es para tiempo seco; son tres pozos. Para que llueve bajan el tipo de agua de lluvia. A veces se pueden confundir, pero ellos conocen... tienen un yatiri que conoce.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================= PESTAÑA 3: SISTEMAS ========================= -->
+        <div id="sistemas" class="tab-content">
+            <h2>3. Mención: Ingeniería de Sistemas - Análisis Detallado</h2>
+            
+            <!-- Listado de Actores con Apartado para Imagen -->
+            <div class="card ACTORES-card ACTORES-image-card">
+                <h3>Lista Detallada de Actores y Entidades</h3>
+                <div class="actors-grid">
+                    <!-- Actor 1 -->
+                    <div class="actor-item card-nested">
+                        <div class="image-placeholder-sm">
+                            <img src="imagen_agricultor.jfif" alt="Agricultor / Comunitario">
+                            <span class="placeholder-text-sm">[ Imagen Agricultor ]</span>
+                        </div>
+                        <div class="actor-info">
+                            <strong>Agricultor / Comunitario:</strong>
+                            <span>Sensor de necesidad (Entrada) y Usuario final del Output.</span>
+                        </div>
+                    </div>
+                    <!-- Actor 2 -->
+                    <div class="actor-item card-nested">
+                        <div class="image-placeholder-sm">
+                            <img src="imagen_yatiri.jfif" alt="Yatiri / Curandero">
+                            <span class="placeholder-text-sm">[ Imagen Yatiri ]</span>
+                        </div>
+                        <div class="actor-info">
+                            <strong>Yatiri / Curandero:</strong>
+                            <span>Procesador Central de Decisión. Ejecutor del algoritmo ritual.</span>
+                        </div>
+                    </div>
+                    <!-- Actor 3 -->
+                    <div class="actor-item card-nested">
+                        <div class="image-placeholder-sm">
+                            <img src="imagen_kallami.jfif" alt="Pachamama (Cerro Kallami)">
+                            <span class="placeholder-text-sm">[ Imagen Kallami ]</span>
+                        </div>
+                        <div class="actor-info">
+                            <strong>Pachamama (Cerro Kallami):</strong>
+                            <span>Base de Datos de Recursos (los 3 Pozos). Entorno reactivo.</span>
+                        </div>
+                    </div>
+                    <!-- Actor 4 -->
+                    <div class="actor-item card-nested">
+                        <div class="image-placeholder-sm">
+                            <img src="imagen_ñangha.png" alt="Ñangha (Ser Maléfico)">
+                            <span class="placeholder-text-sm">[ Imagen Ñangha ]</span>
+                        </div>
+                        <div class="actor-info">
+                            <strong>Ñangha (Ser Maléfico):</strong>
+                            <span>Interferencia/Ruido o fallo del procesador.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Diagrama de Procesos Reestructurado -->
+            <div class="card diagram-card diagram-structured-card">
+                <h3>Diagrama Detallado del Proceso</h3>
+                <div class="process-diagram-structured-v2">
+                    <!-- INICIO -->
+                    <div class="process-block">
+                        <span class="block-title">01. ENTRADA (Sensado)</span>
+                        <span class="block-content">Sequía en cultivos -> Agricultor activa necesidad.</span>
+                    </div>
+                    <div class="diag-arrow">&darr;</div>
+                    <!-- PROCESAMIENTO -->
+                    <div class="process-block">
+                        <span class="block-title">02. PROCESAMIENTO CENTRAL (Yatiri)</span>
+                        <span class="block-content">Subida al cerro -> Clasificación empírica de 3 pozos.</span>
+                    </div>
+                    <div class="diag-arrow">&darr;</div>
+                    <!-- DECISIÓN 4 (REESTRUCTURADA) -->
+                    <div class="process-block decision-block-v2">
+                        <span class="block-title">03. DECISIÓN: Elección del Pozo</span>
+                        <span class="block-content">¿Se extrae el agua correcta?</span>
+                        <div class="decision-branches-v2 grid-2">
+                            <div class="diag-box salt success">ÉXITO: Lluvia Natural</div>
+                            <div class="diag-box salt error">FALLO: Granizada destructiva</div>
+                        </div>
+                    </div>
+                    <div class="diag-arrow">&darr;</div>
+                    <!-- SALIDA -->
+                    <div class="process-block">
+                        <span class="block-title">04. SALIDA (Output & Feedback)</span>
+                        <span class="block-content">Rito de Waxt'a -> feedback Pachamama -> siembra asegurada.</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Propuesta Mejorada y Problema -->
+            <div class="grid-2">
+                <div class="card mejora-card problem-card">
+                    <h3>Problema Identificado (Diagnóstico)</h3>
+                    <p>Incertidumbre crítica en la toma de decisiones humana (Yatiri) al clasificar pozos similares, con alto impacto de fallo (granizada).</p>
+                </div>
+                <div class="card mejora-card">
+                    <h3>Propuesta de Mejora (Gemelo Digital)</h3>
+                    <p>Implementación de Redes de Micro-Sensores IoT de Bajo Impacto y una IA Predictiva de Microclimas como Sistema de Soporte a la Decisión (DSS) del Yatiri, reduciendo la incertidumbre operativa.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================= PESTAÑA 4: HÉROE ========================= -->
+        <div id="heroe" class="tab-content">
+            <h2>4. Aplicación Resumida del Camino del Héroe</h2>
+            <div class="hero-path">
+                <div class="path-item"><span class="step">1</span> <span class="desc"><strong>Mundo Ordinario:</strong> Sequía en Ikiaka pone en riesgo cultivos de papa.</span></div>
+                <div class="path-item"><span class="step">2</span> <span class="desc"><strong>Llamado:</strong> Necesidad de agua; rito en cerro Kallami.</span></div>
+                <div class="path-item"><span class="step">3</span> <span class="desc"><strong>Duda:</strong> Temor a invocar granizada.</span></div>
+                <div class="path-item"><span class="step">4</span> <span class="desc"><strong>Mentor:</strong> Yatiri anciano guía el rito.</span></div>
+                <div class="path-item"><span class="step">5</span> <span class="desc"><strong>Cruce del Umbral:</strong> Ascenso al Cerro Kallami.</span></div>
+                <div class="path-item"><span class="step">6</span> <span class="desc"><strong>Pruebas:</strong> Encuentro con la Ñangha; enfermedad y pánico.</span></div>
+                <div class="path-item"><span class="step">7</span> <span class="desc"><strong>Gran Desafío:</strong> Superar susto; curado con tierra y Waxt'a.</span></div>
+                <div class="path-item"><span class="step">8</span> <span class="desc"><strong>Recompensa:</strong> Identificación correcta del pozo de lluvia y sanación.</span></div>
+                <div class="path-item"><span class="step">9</span> <span class="desc"><strong>Regreso:</strong> Descenso del cerro con el agua ritual.</span></div>
+                <div class="path-item"><span class="step">10</span> <span class="desc"><strong>Transformación:</strong> Lluvia natural; siembra asegurada.</span></div>
+            </div>
+        </div>
+
+        <!-- ========================= PESTAÑA 5: IA ========================= -->
+        <section id="ia" class="tab-content">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-kicker">05 · PROCESO CREATIVO</span>
+            <h2>Documentación de Inteligencia Artificial</h2>
+            <p>
+                Registro del proceso utilizado para transformar el relato
+                andino del Cerro Kallami en una experiencia audiovisual.
+            </p>
+        </div>
+
+
+        <!-- INTRODUCCIÓN -->
+
+        <div class="ai-intro card">
+
+            <div class="ai-intro-icon">
+                ✦
+            </div>
+
+            <div>
+                <h3>Del relato ancestral a la representación audiovisual</h3>
+
+                <p>
+                    La Inteligencia Artificial fue utilizada como herramienta
+                    de apoyo para representar visualmente las diferentes
+                    escenas del relato y posteriormente construir una
+                    reinterpretación desde la Ingeniería de Sistemas.
+                </p>
+
+                <div class="ai-flow">
+
+                    <span>Relato</span>
+                    <b>→</b>
+
+                    <span>Prompt</span>
+                    <b>→</b>
+
+                    <span>Video IA</span>
+                    <b>→</b>
+
+                    <span>Edición</span>
+                    <b>→</b>
+
+                    <span>Resultado</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- HERRAMIENTAS -->
+
+        <div class="grid-3 ai-tools">
+
+            <div class="ai-tool-card">
+
+                <span class="tool-number">01</span>
+
+                <div class="tool-icon">✦</div>
+
+                <h3>Generación de prompts</h3>
+
+                <p>
+                    Diseño de descripciones visuales para representar
+                    personajes, paisajes, rituales y situaciones del relato.
+                </p>
+
+                <strong>Gemini</strong>
+
+            </div>
+
+
+            <div class="ai-tool-card">
+
+                <span class="tool-number">02</span>
+
+                <div class="tool-icon">◈</div>
+
+                <h3>Generación audiovisual</h3>
+
+                <p>
+                    Transformación de las escenas descritas en secuencias
+                    audiovisuales con movimiento cinematográfico.
+                </p>
+
+                <strong>Viggle AI</strong>
+
+            </div>
+
+
+            <div class="ai-tool-card">
+
+                <span class="tool-number">03</span>
+
+                <div class="tool-icon">◇</div>
+
+                <h3>Edición final</h3>
+
+                <p>
+                    Integración de escenas, narración, transiciones y
+                    elementos visuales para construir el producto final.
+                </p>
+
+                <strong>Kapwing</strong>
+
+            </div>
+
+        </div>
+
+
+        <!-- PREGUNTA GUÍA -->
+
+        <div class="ai-question">
+
+            <span>✦ PREGUNTA GUÍA</span>
+
+            <p>
+                ¿Cómo puede la tecnología representar un conocimiento
+                ancestral sin perder el significado cultural del relato?
+            </p>
+
+        </div>
+
+
+        <!-- PROMPTS -->
+
+        <div class="prompt-section">
+
+            <div class="prompt-section-header">
+
+                <div>
+                    <span class="section-kicker">ARCHIVO VISUAL</span>
+
+                    <h3>
+                        Prompts utilizados en la producción
+                    </h3>
+                </div>
+
+                <span class="prompt-count">
+                    30 TOMAS
+                </span>
+
+            </div>
+
+
+            <!-- PARTE A -->
+
+            <div class="prompt-group">
+
+                <div class="prompt-group-title">
+
+                    <div class="prompt-badge">A</div>
+
+                    <div>
+                        <h3>Relato Original</h3>
+
+                        <p>
+                            Representación visual del relato del Cerro Kallami
+                        </p>
+                    </div>
+
+                    <span class="prompt-time">
+                        0:00 — 1:12
+                    </span>
+
+                </div>
+
+
+                <!-- PROMPT 1 -->
+
+                <div class="prompt-card">
+
+                    <div class="prompt-card-top">
+
+                        <span class="shot-number">
+                            TOMA 01
+                        </span>
+
+                        <span class="shot-type">
+                            PLANO GENERAL
+                        </span>
+
+                        <span class="shot-time">
+                            00:00 — 00:04
+                        </span>
+
+                    </div>
+
+                    <p class="shot-description">
+                        Presentación del paisaje del Altiplano y de la tierra
+                        seca del campo de papa.
+                    </p>
+
+                    <details>
+
+                        <summary>
+                            Ver prompt utilizado
+                            <span>＋</span>
+                        </summary>
+
+                        <div class="prompt-text">
+                            Wide cinematic landscape shot of dry cracked earth
+                            in a Bolivian Altiplano potato field, morning
+                            sunlight, cold atmosphere, year 2006 context,
+                            slow horizontal pan right, highly detailed 8k
+                            --ar 16:9
+                        </div>
+
+                    </details>
+
+                </div>
+
+
+                <!-- PROMPT 2 -->
+
+                <div class="prompt-card">
+
+                    <div class="prompt-card-top">
+
+                        <span class="shot-number">
+                            TOMA 02
+                        </span>
+
+                        <span class="shot-type">
+                            PLANO MEDIO
+                        </span>
+
+                        <span class="shot-time">
+                            00:04 — 00:08
+                        </span>
+
+                    </div>
+
+                    <p class="shot-description">
+                        El agricultor observa la tierra seca y expresa
+                        preocupación por la situación de sus cultivos.
+                    </p>
+
+                    <details>
+
+                        <summary>
+                            Ver prompt utilizado
+                            <span>＋</span>
+                        </summary>
+
+                        <div class="prompt-text">
+                            Medium shot of a male Aymara farmer wearing
+                            traditional rural 2006 clothes kneeling on dry
+                            soil, touching cracked earth with a worried
+                            expression, soft natural daylight, realistic
+                            textures --ar 16:9
+                        </div>
+
+                    </details>
+
+                </div>
+
+
+                <!-- PROMPT 3 -->
+
+                <div class="prompt-card">
+
+                    <div class="prompt-card-top">
+
+                        <span class="shot-number">
+                            TOMA 03
+                        </span>
+
+                        <span class="shot-type">
+                            PLANO GENERAL
+                        </span>
+
+                        <span class="shot-time">
+                            00:08 — 00:12
+                        </span>
+
+                    </div>
+
+                    <p class="shot-description">
+                        Introducción del Cerro Kallami como espacio central
+                        del relato.
+                    </p>
+
+                    <details>
+
+                        <summary>
+                            Ver prompt utilizado
+                            <span>＋</span>
+                        </summary>
+
+                        <div class="prompt-text">
+                            Wide landscape shot of sacred Mount Kallami under
+                            a vast sky, static clouds, majestic mountain peak,
+                            slow tilt up camera movement, highly detailed
+                            --ar 16:9
+                        </div>
+
+                    </details>
+
+                </div>
+
+
+                <!-- RESTO DE TOMAS -->
+
+                <div class="prompt-summary">
+
+                    <div class="summary-icon">30</div>
+
+                    <div>
+
+                        <strong>
+                            Tomas audiovisuales documentadas
+                        </strong>
+
+                        <p>
+                            La Parte A continúa con la representación del
+                            camino hacia el Kallami, la aparición de la
+                            Ñangha, la intervención del Yatiri, la mesa
+                            ritual, los tres pozos de agua y la llegada
+                            de la lluvia.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PARTE B -->
+
+            <div class="prompt-group technology-group">
+
+                <div class="prompt-group-title">
+
+                    <div class="prompt-badge">B</div>
+
+                    <div>
+                        <h3>Reinterpretación Actual</h3>
+
+                        <p>
+                            Transformación del relato desde la Ingeniería
+                            de Sistemas
+                        </p>
+                    </div>
+
+                    <span class="prompt-time">
+                        1:12 — 1:48
+                    </span>
+
+                </div>
+
+
+                <div class="prompt-card">
+
+                    <div class="prompt-card-top">
+
+                        <span class="shot-number">
+                            TOMA 19
+                        </span>
+
+                        <span class="shot-type">
+                            PLANO MEDIO
+                        </span>
+
+                        <span class="shot-time">
+                            01:12 — 01:16
+                        </span>
+
+                    </div>
+
+                    <p class="shot-description">
+                        Representación digital del Cerro Kallami como un
+                        sistema susceptible de ser monitoreado.
+                    </p>
+
+                    <details>
+
+                        <summary>
+                            Ver prompt utilizado
+                            <span>＋</span>
+                        </summary>
+
+                        <div class="prompt-text">
+                            Medium shot, glowing digital vector lines
+                            overlaying a 3D topographic model of Mount
+                            Kallami, dark technical background, system
+                            engineering concept, slow rotation --ar 16:9
+                        </div>
+
+                    </details>
+
+                </div>
+
+
+                <div class="prompt-card">
+
+                    <div class="prompt-card-top">
+
+                        <span class="shot-number">
+                            TOMA 21
+                        </span>
+
+                        <span class="shot-type">
+                            PLANO MEDIO
+                        </span>
+
+                        <span class="shot-time">
+                            01:20 — 01:24
+                        </span>
+
+                    </div>
+
+                    <p class="shot-description">
+                        Conversión del conocimiento del Yatiri en un modelo
+                        de decisión representado mediante flujos de datos.
+                    </p>
+
+                    <details>
+
+                        <summary>
+                            Ver prompt utilizado
+                            <span>＋</span>
+                        </summary>
+
+                        <div class="prompt-text">
+                            Medium shot, glowing schematic diagram connecting
+                            the Yatiri figure to three data paths (rain,
+                            hail, dry), digital system diagram, smooth
+                            camera pan left --ar 16:9
+                        </div>
+
+                    </details>
+
+                </div>
+
+
+                <div class="prompt-card">
+
+                    <div class="prompt-card-top">
+
+                        <span class="shot-number">
+                            TOMA 23
+                        </span>
+
+                        <span class="shot-type">
+                            PLANO GENERAL
+                        </span>
+
+                        <span class="shot-time">
+                            01:28 — 01:32
+                        </span>
+
+                    </div>
+
+                    <p class="shot-description">
+                        Integración conceptual de sensores IoT con el
+                        entorno natural del Cerro Kallami.
+                    </p>
+
+                    <details>
+
+                        <summary>
+                            Ver prompt utilizado
+                            <span>＋</span>
+                        </summary>
+
+                        <div class="prompt-text">
+                            Wide shot of a small weather station built inside
+                            a stone structure on top of an Andean peak,
+                            subtle camera orbit, fusion of nature and modern
+                            IoT technology --ar 16:9
+                        </div>
+
+                    </details>
+
+                </div>
+
+
+                <div class="prompt-summary technology-summary">
+
+                    <div class="summary-icon">IA</div>
+
+                    <div>
+
+                        <strong>
+                            Tecnología aplicada al territorio
+                        </strong>
+
+                        <p>
+                            Las últimas tomas representan sensores,
+                            monitoreo de microclima, predicción y la
+                            colaboración entre conocimiento ancestral
+                            e Ingeniería de Sistemas.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CRÉDITOS DE PRODUCCIÓN -->
+
+            <div class="production-card">
+
+                <div class="production-title">
+
+                    <span class="section-kicker">
+                        FICHA DE PRODUCCIÓN
+                    </span>
+
+                    <h3>
+                        Herramientas utilizadas
+                    </h3>
+
+                </div>
+
+                <div class="production-grid">
+
+                    <div>
+                        <span>GENERACIÓN DE PROMPTS</span>
+                        <strong>Gemini</strong>
+                    </div>
+
+                    <div>
+                        <span>GENERACIÓN DE VIDEO</span>
+                        <strong>Viggle AI</strong>
+                    </div>
+
+                    <div>
+                        <span>EDICIÓN</span>
+                        <strong>Kapwing</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+        <!-- ========================= PESTAÑA 6: CRÉDITOS ========================= -->
+        <div id="creditos" class="tab-content">
+            <h2>6. Créditos y Documentación de Entrega</h2>
+            <div class="grid-3">
+                <div class="card credit-card student-card">
+                    <h4>Estudiante</h4>
+                    <p><strong>Autora:</strong> Lucero Elizabeth Mamani Ampuero</p>
+                    <p>Mención: Ingeniería de Sistemas</p>
+                    <p>Asignatura: Taller de Proyectos</p>
+                </div>
+                <div class="card credit-card relay-card">
+                    <h4>Relato Base</h4>
+                    <p>"Ritos y tipos de agua en el cerro Kallami"</p>
+                    <p>Narrador: Ernesto Marqués Chávez (2006)</p>
+                    <p>Archivo Oral de la Carrera de Literatura (2010)</p>
+                </div>
+                <div class="card credit-card ia-card">
+                    <h4>Herramientas IA</h4>
+                    <p>Gemini (Prompts/Web), Kling AI (Video), Kapwing (Edición), Midjourney (Imágenes), ElevenLabs (Voz TTS).</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Lucero Elizabeth Mamani Ampuero — Taller de Proyectos.</p>
+    </footer>
+
+    <!-- Vinculación del archivo JS externo -->
+    <script src="script.js"></script>
+</body>
+</html>
